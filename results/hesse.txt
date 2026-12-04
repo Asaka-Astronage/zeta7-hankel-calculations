@@ -1,0 +1,22 @@
+n=1 blocks=[0, 0, 0, 0, 2, 3, 4, 5, 6, 7] degN=127 degD=416 hmax(by degree)=72 h=70
+zeta orders with nonzero coefficient: [7, 9, 11, 13]
+sign=-1.0 log|det_mon|=11729.7717454 log|det H_n(E)|=-21754.482907  /N=-6.7560506  /h^2=-4.4396904
+
+n=1 blocks=[0, 0, 0, 0, 2, 3, 4, 5] degN=127 degD=348 hmax(by degree)=55 h=55
+zeta orders with nonzero coefficient: [7, 9, 11]
+sign=-1.0 log|det_mon|=8868.51472082 log|det H_n(E)|=-10316.185471  /h^2=-3.4103092
+
+n=1 blocks=[0, 0, 0, 0, 2, 3] degN=127 degD=272 hmax(by degree)=36 h=36
+zeta orders with nonzero coefficient: [7, 9]
+sign=-1.0 log|det_mon|=4638.85417862 log|det H_n(E)|=-2457.08046631  /h^2=-1.8958954
+
+n=1 blocks=[0, 0, 0, 0] degN=127 degD=188 hmax(by degree)=15 h=15
+zeta orders with nonzero coefficient: [7]
+sign=-1.0 log|det_mon|=1253.42278788 log|det H_n(E)|=426.534547338  /h^2=1.8957091
+
+n=2 blocks=[0, 0, 0, 0] degN=253 degD=372 hmax(by degree)=30 h=30
+zeta orders with nonzero coefficient: [7]
+sign=-1.0 log|det_mon|=6730.5269019 log|det H_n(E)|=2139.45505372  /h^2=2.3771723
+
+n=1 ZB=0,10;-1,10;-2,10;-3,11;-4,12 degN=127 degD=188 hmax=15 h=15 deg P=15 | log|D(z)|=1253.4228 log|c_n|=-1725.7562 log|P(z7)|=2979.179 (dps check -6.11e-1037) | /h^2: anal=5.5708 arith=7.67 total=13.241  E_basis_analytic=1.895709 E_basis_arith=11.34509 | dps=(3000, 6000)
+n=1 ZB=0,10 degN=21 degD=188 hmax=42 h=42 deg P=42 | log|D(z)|=5270.7744 log|c_n|=-213.28348 log|P(z7)|=5484.0579 (dps check -3.9e-8327) | /h^2: anal=2.988 arith=0.12091 total=3.1089  E_basis_analytic=-2.803019 E_basis_arith=5.911895 | dps=(12000, 24000)

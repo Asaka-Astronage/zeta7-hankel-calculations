@@ -1,0 +1,24 @@
+s=7 K=40 N=9 beta=8 deg=31
+  p= 17 条件(4.9)=満 gamma_out=-47 v_p^G(Delta)=8 余り=55 OK（delta=2 の類あり）
+  p= 19 条件(4.9)=満 gamma_out=-45 v_p^G(Delta)=-2 余り=43 OK
+  p= 23 条件(4.9)=満 gamma_out=-67 v_p^G(Delta)=-61 余り=6 OK
+  p= 29 条件(4.9)=満 gamma_out=-38 v_p^G(Delta)=-38 余り=0 OK
+  p= 31 条件(4.9)=満 gamma_out=-14 v_p^G(Delta)=-14 余り=0 OK
+  p= 37 条件(4.9)=満 gamma_out=-4 v_p^G(Delta)=-4 余り=0 OK
+  条件を満たす素数での破れ: 0
+s=7 K=40 N=10 beta=8 deg=30
+  p= 17 条件(4.9)=満 gamma_out=-45 v_p^G(Delta)=21 余り=66 OK（delta=2 の類あり）
+  p= 19 条件(4.9)=満 gamma_out=-43 v_p^G(Delta)=6 余り=49 OK（delta=2 の類あり）
+  p= 23 条件(4.9)=満 gamma_out=-51 v_p^G(Delta)=-33 余り=18 OK
+  p= 29 条件(4.9)=満 gamma_out=-36 v_p^G(Delta)=-36 余り=0 OK
+  p= 31 条件(4.9)=満 gamma_out=-20 v_p^G(Delta)=-20 余り=0 OK
+  p= 37 条件(4.9)=満 gamma_out=-4 v_p^G(Delta)=-4 余り=0 OK
+  条件を満たす素数での破れ: 0
+s=5 K=40 N=10 beta=6 deg=30
+  p= 17 条件(4.9)=満 gamma_out=-45 (4.14)=-25 v_p^G(Delta)=18 余り=63 OK（delta=2 の類あり）
+  p= 19 条件(4.9)=満 gamma_out=-43 (4.14)=-33 v_p^G(Delta)=6 余り=49 OK（delta=2 の類あり）
+  p= 23 条件(4.9)=満 gamma_out=-47 (4.14)=-47 v_p^G(Delta)=-23 余り=24 OK
+  p= 29 条件(4.9)=満 gamma_out=-36 (4.14)=-36 v_p^G(Delta)=-36 余り=0 OK
+  p= 31 条件(4.9)=満 gamma_out=-30 (4.14)=-30 v_p^G(Delta)=-30 余り=0 OK
+  p= 37 条件(4.9)=満 gamma_out=-12 (4.14)=-12 v_p^G(Delta)=-12 余り=0 OK
+  条件を満たす素数での破れ: 0
