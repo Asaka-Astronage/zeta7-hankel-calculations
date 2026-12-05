@@ -37,3 +37,5 @@ Fauzan's ζ(5) calculation supplies the baseline, the local valuation formulas a
 [Generalized Hankel kernel controls](kernel-controls/README.md). Exact block-degeneracy and seven factorization checks, with a finite rounding grid and precision diagnostics for ζ(5) and ζ(7). Grade C.
 
 [Finite kernel survey, determinant identities, signed-numerator counts and independent G46 controls](finite-kernel-survey/README.md) — exact polynomial calculations, numerical evaluations and corrected comparisons by degree.
+
+[Eight- and ten-pole staircases, matched numerical controls and the function-field comparison](staircase-controls/README.md).

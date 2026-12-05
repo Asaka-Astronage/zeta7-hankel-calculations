@@ -30,3 +30,5 @@ python3 code/cap4_total.py 1 '0,10' 1 12000 24000
 Grade C finite controls. The original results had internal mathematical and computational checks. The rerun distinguished the basis of the reported analytic terms and increased precision for the one-block evaluation. No ChatGPT review, Lean proof for the truncations or external peer review is recorded. [Direct determinant](code/g46_n1.py) · [Primitive polynomial](code/cap4_total.py) · [Reproduction values](results/hesse.txt)
 
 [Finite kernel survey, determinant identities, signed-numerator counts and independent G46 controls](finite-kernel-survey/README.md) — exact polynomial calculations, numerical evaluations and corrected comparisons by degree.
+
+[Eight- and ten-pole staircases, matched numerical controls and the function-field comparison](staircase-controls/README.md).
