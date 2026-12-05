@@ -35,7 +35,7 @@ def det_frac(M):
                 for k in range(c+1,n): Mr[k]-=f*Mc[k]
     return d
 
-def main(s,K,N,beta):
+def determinant_coefficients(s,K,N,beta):
     h=K-N; mmax=2*h-2
     A=[1]
     for a in range(1,N+1):
@@ -85,6 +85,11 @@ def main(s,K,N,beta):
         for i in range(len(coef)-1): coef[i]-=xs[k]*coef[i+1]
         coef[0]+=dd[k]
     while len(coef)>1 and coef[-1]==0: coef.pop()
+    return coef
+
+def main(s,K,N,beta):
+    h=K-N
+    coef=determinant_coefficients(s,K,N,beta)
     L=1
     for c in coef: L=L*c.denominator//gcd(L,c.denominator)
     ints=[int(c*L) for c in coef]; g=0

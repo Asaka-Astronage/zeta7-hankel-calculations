@@ -1,0 +1,51 @@
+$ python3 block_controls.py
+W1+pole(Wa) [7, 7] zero
+W1+pole(Wa) [12, 2] zero
+W1*t/(t+17^2)(Wc) [7, 7] zero
+W1*t/(t+17^2)(Wc) [13, 1] deg=14 sign=1 logP=174.2311 logcontent=-368.72
+W1,Wd h2=6 [8, 6] deg=14 sign=1 logP=148.2938 logcontent=-553.08
+Wd,W1 swap [6, 8] deg=14 sign=1 logP=148.2938 logcontent=-553.08
+W1,Wd h2=7 (予想 0) [7, 7] zero
+W1,Wd h2=8 (予想 0) [6, 8] zero
+positive single Kernel(zeros={1: 5, 3: 2}, poles=2..15[13], c=1) [12] deg=12 sign=1 logP=142.2225 logcontent=-335.82
+positive single Kernel(zeros={}, poles=1..12[12], c=0) [12] deg=12 sign=1 logP=75.3865 logcontent=-412.60
+few poles: 4 poles, h=8 [8] deg=4 sign=1 logP=47.1742 logcontent=-22.19
+
+$ python3 finite_controls.py factor
+s=7 K=12 N=1 beta=8 degree=11 multiplicity=1 log|P|=85.873988
+s=5 K=12 N=1 beta=6 degree=11 multiplicity=1 log|P|=-38.048727
+s=7 K=16 N=2 beta=8 degree=14 multiplicity=1 log|P|=199.707061
+s=5 K=16 N=2 beta=6 degree=14 multiplicity=1 log|P|=-55.042605
+s=7 K=20 N=2 beta=8 degree=18 multiplicity=1 log|P|=299.010668
+s=5 K=20 N=2 beta=6 degree=18 multiplicity=1 log|P|=-99.284411
+s=7 K=24 N=2 beta=6 degree=22 multiplicity=1 log|P|=393.182779
+
+$ python3 finite_controls.py rounding
+K=20 N=2 h=18 degree=18 sign=1 log|P|=268.843679 per_K2=0.672109 per_h=14.935760 per_h2=0.829764
+K=24 N=2 h=22 degree=22 sign=1 log|P|=393.182779 per_K2=0.682609 per_h=17.871945 per_h2=0.812361
+K=24 N=3 h=21 degree=21 sign=1 log|P|=423.435405 per_K2=0.735131 per_h=20.163591 per_h2=0.960171
+K=28 N=2 h=26 degree=26 sign=1 log|P|=573.653400 per_K2=0.731701 per_h=22.063592 per_h2=0.848600
+K=28 N=3 h=25 degree=25 sign=1 log|P|=599.555671 per_K2=0.764739 per_h=23.982227 per_h2=0.959289
+K=32 N=3 h=29 degree=29 sign=1 log|P|=810.934036 per_K2=0.791928 per_h=27.963243 per_h2=0.964250
+K=32 N=4 h=28 degree=28 sign=1 log|P|=798.186439 per_K2=0.779479 per_h=28.506659 per_h2=1.018095
+K=36 N=3 h=33 degree=33 sign=1 log|P|=1007.448377 per_K2=0.777352 per_h=30.528739 per_h2=0.925113
+K=36 N=4 h=32 degree=32 sign=1 log|P|=968.565825 per_K2=0.747350 per_h=30.267682 per_h2=0.945865
+
+$ python3 fit_sensitivity.py
+alpha=1/10 interp logP/K^2: {20: 0.6721, 24: 0.7036, 28: 0.7581, 32: 0.7894, 36: 0.7594}
+  aK2+bKlogK+cK+d [   -9.218    533.7635 -1743.9997  6856.3838] cond=5.1e+05
+  aK2+bKlogK+cK [-2.07000e-02  2.53785e+01 -6.26222e+01] cond=4.7e+03
+  aK2+cK+d [   0.4621   19.9647 -323.8692] cond=2.5e+04
+  aK2+cK [ 0.8793 -3.746 ] cond=1.8e+02
+  K=20..44 7pts 4param: sigma=1.0 -> sd(a)=0.0987
+  K=20..44 7pts 4param: sigma=10.0 -> sd(a)=0.9873
+  K=20..44 7pts 4param: sigma=30.0 -> sd(a)=2.9618
+  K=20..44 7pts 3param(no KlogK): sigma=1.0 -> sd(a)=0.0068
+  K=20..44 7pts 3param(no KlogK): sigma=10.0 -> sd(a)=0.0682
+  K=20..44 7pts 3param(no KlogK): sigma=30.0 -> sd(a)=0.2046
+  misspec: 1.0*K^1.5 の項 -> a のずれ 0.0337
+  misspec (3param): 1.0*K^1.5 -> a のずれ 0.0669
+  misspec: 0.01*K^2 log K -> a のずれ 0.0594
+
+$ python3 oracle.py 7 20 2 8
+s=7 K=20 N=2 beta=8 h=18 deg=18 sign=1 logP=299.010668 logP/K^2=0.747527 logP/h^2=0.922872 log height=1756.4 logcontent=-339.336 prec_ok=True
