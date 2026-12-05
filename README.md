@@ -39,3 +39,5 @@ Fauzan's ζ(5) calculation supplies the baseline, the local valuation formulas a
 [Finite kernel survey, determinant identities, signed-numerator counts and independent G46 controls](finite-kernel-survey/README.md) — exact polynomial calculations, numerical evaluations and corrected comparisons by degree.
 
 [Eight- and ten-pole staircases, matched numerical controls and the function-field comparison](staircase-controls/README.md).
+
+[Real and 2-adic evaluations of the LSZ coefficients, a weight-seven derivative test, and the correction on Kilani’s prior work](padic-comparison/README.md).
