@@ -24,3 +24,5 @@ python3 finite_controls.py rounding
 python3 fit_sensitivity.py
 python3 oracle.py 7 20 2 8
 ~~~
+
+[Finite kernel survey, determinant identities, signed-numerator counts and independent G46 controls](../finite-kernel-survey/README.md) — exact polynomial calculations, numerical evaluations and corrected comparisons by degree.
