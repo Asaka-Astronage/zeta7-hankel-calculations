@@ -41,3 +41,5 @@ Fauzan's ζ(5) calculation supplies the baseline, the local valuation formulas a
 [Eight- and ten-pole staircases, matched numerical controls and the function-field comparison](staircase-controls/README.md).
 
 [Real and 2-adic evaluations of the LSZ coefficients, a weight-seven derivative test, and the correction on Kilani’s prior work](padic-comparison/README.md).
+
+[Kilani’s Hankel polynomials at the real and 2-adic places](kilani-two-places/README.md). The finite comparison supplies the parity factorization, all 20 same-degree controls and independent evaluations at selected points.

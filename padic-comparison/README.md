@@ -52,3 +52,5 @@ Use Python 3 with SymPy and mpmath. The following programs print their results a
 - `python weight_seven.py` computes the partial fractions through $n=40$, the finite height and valuation data, and the 8- and 9-point extrapolations. [Derivative and denominator calculation](weight_seven.py)
 
 Grade C computation and literature correction. The real series was checked with a separate implementation. The 2-adic proxies and the weight-seven budget were reproduced from the same arithmetic implementation. There is no completed ChatGPT mathematical review or Lean formalization of these calculations. They give no irrationality conclusion for the classical $\zeta(7)$.
+
+[Kilani’s Hankel polynomials at the real and 2-adic places](../kilani-two-places/README.md). The finite comparison supplies the parity factorization, all 20 same-degree controls and independent evaluations at selected points.
