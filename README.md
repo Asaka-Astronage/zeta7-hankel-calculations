@@ -47,3 +47,5 @@ Fauzan's ζ(5) calculation supplies the baseline, the local valuation formulas a
 [Odd half-lattice poles and products of same-degree controls](half-pole-controls/README.md). The weight-seven normalization check and the 517 real controls include the effect of multiplying lower-degree polynomials.
 
 [Mixed determinants at two places](mixed-hankel/README.md) gives the Volkenborn normalization proof, all 1,912 mixed polynomials by their defining parameters, and the finite definiteness correction. [Abel–Plana and the residue term](abel-plana/README.md) compares the two parity blocks at odd sizes 3, 5 and 7.
+
+[Variable pole orders](variable-pole-orders/README.md) compares 161 profiles with degree-matched controls, resolves four 2-adic valuations and checks how the residue contribution changes when the contour moves.

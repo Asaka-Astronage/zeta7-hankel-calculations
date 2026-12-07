@@ -31,7 +31,7 @@ Set $K=3n+1$. Block A uses moments of $s^{i+j}$ and block B those of $s^{i+j+1}$
 
 At $n=3$ the relative determinant discrepancies between the full and residue terms are $6.73\times10^{-7}$ and $3.46\times10^{-8}$. Direct quadrature checks every moment $s^j$, $0\le j<K$, against the sum of integral and residue. The largest normalized discrepancies are $3.88\times10^{-81}$, $2.33\times10^{-73}$ and $7.67\times10^{-70}$ for the three sizes. In particular $10^{-70}$ is too small as a common upper bound. Direct summation before integration by parts also checks $n=3,j=0,1$.
 
-The integral alone is positive on squares in A and negative on shifted squares in B because $s=-y^2$ on the imaginary axis. Both full blocks of $-L_\pm$ are positive definite at the tested sizes. This sign distinction and the observed determinant gap describe a specific obstruction to importing an integral-only bound. A simple-pole, fifth-derivative model and a mixed pole-order model have been proposed to suppress the residues. Their asymptotic gains and arithmetic costs are unmeasured. [Certified signs for the full finite range](../mixed-hankel/README.md)
+The integral alone is positive on squares in A and negative on shifted squares in B because $s=-y^2$ on the imaginary axis. Both full blocks of $-L_\pm$ are positive definite at the tested sizes. This sign distinction and the observed determinant gap describe a specific obstruction to importing an integral-only bound. A simple-pole, fifth-derivative model and a mixed pole-order model have been proposed to suppress the residues. Finite measurements for variable pole orders are now available. The asymptotic arithmetic and real margins remain open. [Certified signs for the full finite range](../mixed-hankel/README.md)
 
 ## Reproduction and review
 
@@ -44,3 +44,5 @@ python3 residues.py
 Python 3 and mpmath are required. The quadrature computes the integral directly and uses exact rational local coefficients for $\mathcal R$. The separate residue program re-expands the principal parts and takes the integral as the difference from the full functional at $n=3,5$. Those two checks share the real moment implementation. [Quadrature and Hankel blocks](quadrature.py) · [Direct-sum diagnostic](direct_sum.py) · [Separate residue expansion](residues.py)
 
 Grade C working draft. A separate Claude calculation checked the residue and determinant table for $n=3,5$. All three sizes were rerun for release. The earlier ChatGPT review concerned the signs of the full forms and the mixed scan. This Abel–Plana argument has no recorded ChatGPT review, Lean formalization or external peer review. The finite values alone give no asymptotic estimate or result on real $\zeta(7)$.
+
+[Variable pole orders](../variable-pole-orders/README.md) compares 161 profiles with degree-matched controls, resolves four 2-adic valuations and checks how the residue contribution changes when the contour moves.
