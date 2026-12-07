@@ -56,5 +56,7 @@ def run(n,K):
     assert odd0 and r['precision_ok'] and r['deg'] == K
     assert abs(r['logP'] - target[n,K]) < 0.01
     print(f"n={n} K={K} deg={r['deg']} logQ={r['logP']:.2f} logH={r['logH']:.2f} prec_ok={r['precision_ok']} 奇数次のモーメントが全部0:{odd0}",flush=True)
-for n,K in ((5,16),(7,20),(7,22)):
-    run(n,K)
+
+if __name__ == "__main__":
+    for n,K in ((5,16),(7,20),(7,22)):
+        run(n,K)

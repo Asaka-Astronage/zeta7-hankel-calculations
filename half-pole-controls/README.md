@@ -53,3 +53,5 @@ From this directory with Python 3 and mpmath, run the two commands below. Compar
 python3 check_two_places.py
 python3 survey.py --all > recomputed.csv
 ~~~
+
+[Mixed determinants at two places](../mixed-hankel/README.md) gives the Volkenborn normalization proof, all 1,912 mixed polynomials by their defining parameters, and the finite definiteness correction. [Abel–Plana and the residue term](../abel-plana/README.md) compares the two parity blocks at odd sizes 3, 5 and 7.
