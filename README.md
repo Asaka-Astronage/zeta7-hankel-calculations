@@ -43,3 +43,5 @@ Fauzan's ζ(5) calculation supplies the baseline, the local valuation formulas a
 [Real and 2-adic evaluations of the LSZ coefficients, a weight-seven derivative test, and the correction on Kilani’s prior work](padic-comparison/README.md).
 
 [Kilani’s Hankel polynomials at the real and 2-adic places](kilani-two-places/README.md). The finite comparison supplies the parity factorization, all 20 same-degree controls and independent evaluations at selected points.
+
+[Odd half-lattice poles and products of same-degree controls](half-pole-controls/README.md). The weight-seven normalization check and the 517 real controls include the effect of multiplying lower-degree polynomials.

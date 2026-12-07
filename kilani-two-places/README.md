@@ -41,6 +41,8 @@ One earlier reading replaced the sixth power in $W_n$ with the single rising fac
 
 For the full determinant the measured $v_2(\Delta_K)$ exceeds the numerical value of Kilani’s Theorem 4.1 lower bound on the 20 selected cases. Relative to the simpler sum $2\sum_{i=0}^{K-1}v_2(i!)+4K(3n+1)+6K v_2(n!)$, the differences range from $-184$ to $+48$ bits. The budgets distinguish those two comparisons. Trial division fully resolves the rational content on these rows. Comparing the size of each even moment to the sum of the absolute sizes of its two terms at $(3,10),(5,16),(7,22)$ provides a further real cancellation check. [Per-row arithmetic](budgets.json) · [Cancellation calculation](cancellation.py)
 
+The same-degree gaps above compare single determinant controls. The square of the degree-eight Fauzan control has real log absolute value $61.30127788$, below the degree-sixteen single control $172.72725993$. [Product comparison and odd half-lattice pole checks](../half-pole-controls/README.md)
+
 ## Reproduction and verification
 
 Use Python 3 with mpmath and SymPy and keep the repository layout for the shared determinant routine. In this directory the following commands reconstruct all 29 rational determinants, both CSV tables and the per-polynomial metrics. The trials use exact rational interpolation, modular arithmetic and increasing-precision real evaluations. The real log values have numerical precision checks and no interval certificates.
