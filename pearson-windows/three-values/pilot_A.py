@@ -31,7 +31,12 @@ def solve_knot(a,K,s,iters=1500):
             if m<best[0]: best=(m,w.copy())
     return best[1],best[0]
 def A_pilot(h,k,A1,lower,eta=0.6,tau=0.02,ny=1200,nfine=20000,ncent=40):
-    t=h+1; al=np.array([A1]*t+list(lower)); C=(al.sum()-t)/2
+    t = h + 1
+    upper = sorted(A1, reverse=True) if np.ndim(A1) else [A1]*t
+    if len(upper) != t or len(lower) != 2*k + 2:
+        raise ValueError("Incorrect endpoint count")
+    al = np.array(upper + list(lower))
+    C = (al.sum() - t) / 2
     y=np.linspace(0,5,ny); G,S=Gfun(y,eta,t,al); a=G-2*np.pi*y
     yc=np.linspace(0,3.0,ncent); Zc=(1+(eta+1j)*yc)**2
     xi=np.concatenate([Zc,0.85*Zc,1.15*Zc+0.0j])

@@ -43,3 +43,5 @@ OPENBLAS_NUM_THREADS=1 python replay.py --jobs 2
 ```
 
 The evaluator also accepts one JSON object per input line. Use `"mode": "fine"` for the finer mesh. The rows in `matched_scale` record the individual endpoint shifts. [Command-line evaluator](eval_margin.py) · [Archive replay](replay.py)
+
+Allowing the five upper endpoints to vary independently gave a best recorded unequal-endpoint score of −0.52929564. Two apparent positive scores from an early independent valuation were withdrawn after correcting the factorial term. [Unequal endpoints, data and correction](unequal.md)

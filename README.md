@@ -55,3 +55,5 @@ Fauzan's ζ(5) calculation supplies the baseline, the local valuation formulas a
 [The three-value Pearson window](pearson-windows/three-values/README.md) gives the negative margins for 442 endpoint configurations and the calibration against the four-value result. A [second endpoint search](pearson-windows/three-values/followup.md) found negative margins at all 5,092 distinct configurations meeting its scale cutoff.
 
 [Varying the numerator zero order](variable-pole-orders/zero-orders/README.md) lowers the best observed normalized gap to 11.4667, recovers 67 random inputs and distinguishes irreducible parity factors from their product.
+
+Allowing the five upper endpoints to vary independently gave a best recorded unequal-endpoint score of −0.52929564. Two apparent positive scores from an early independent valuation were withdrawn after correcting the factorial term. [Unequal endpoints, data and correction](pearson-windows/three-values/unequal.md)

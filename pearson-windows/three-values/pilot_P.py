@@ -1,7 +1,12 @@
 # 監査の下見：(2.28)-(2.32) の連続の極限 P = ∫_ε L(u) du − (2q+h+6)Cε を素直に書き、論文の 3 窓と比べる〔数値〕
 import numpy as np, sys, json, time
 def setup(h,k,A1,lower):
-    t=h+1; q=t+2*k+2; al=np.array([A1]*t+list(lower),float); assert len(lower)==2*k+2
+    t = h + 1
+    q = t + 2*k + 2
+    upper = sorted(A1, reverse=True) if np.ndim(A1) else [A1]*t
+    if len(upper) != t or len(lower) != 2*k + 2:
+        raise ValueError("Incorrect endpoint count")
+    al = np.array(upper + list(lower), float)
     C=(al.sum()-t)/2; return t,q,al,C
 def Hmax(T,lam,b,nu,kind):
     # kind 0: not good (lam already shifted), 1: good multi, 2: good single
@@ -19,7 +24,7 @@ def Hmax(T,lam,b,nu,kind):
     return best
 def L_of_u(u,t,q,al,C):
     lo=al[t:]; a1=al[0]; astar=lo.max()
-    nu=np.sum(np.floor(2*lo/u))-2*t*np.floor((1-a1)/u)
+    nu=np.sum(np.floor(2*lo/u))-2*np.sum(np.floor((1-al[:t])/u))
     # breakpoints in v in (0,u/2)
     bp=[0.0,u/2]
     for a in list(al)+[1.0]:

@@ -24,11 +24,14 @@ def setup(h, k, A1, lower):
     if k < 1: raise ValueError("k ≥ 1")
     lower = sorted((float(x) for x in lower), reverse=True)
     if len(lower) != 2 * k + 2: raise ValueError(f"lower は 2k+2={2*k+2} 個")
-    A1 = float(A1)
-    if not (0.0 < A1 < 1.0): raise ValueError("0 < A1 < 1")
-    if any((x < 0.0) or (x > A1) or not math.isfinite(x) for x in lower): raise ValueError("0 ≤ lower ≤ A1")
-    t = h + 1; q = t + 2 * k + 2
-    al = np.array([A1] * t + lower, float)
+    t = h + 1
+    q = t + 2 * k + 2
+    top = [float(A1)] * t if np.ndim(A1) == 0 else sorted(map(float, A1), reverse=True)
+    if len(top) != t or not all(0 < x < 1 for x in top):
+        raise ValueError("Supply h+1 upper endpoints strictly between 0 and 1")
+    if any(not (0 <= x <= top[-1]) for x in lower):
+        raise ValueError("Every lower endpoint must lie between zero and the smallest upper endpoint")
+    al = np.array(top + lower, float)
     C = (al.sum() - t) / 2.0
     if not (C > 0): raise ValueError("β ≤ 0（C ≤ 0）")
     return t, q, al, C
