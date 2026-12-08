@@ -52,4 +52,6 @@ Fauzan's ζ(5) calculation supplies the baseline, the local valuation formulas a
 
 [Davidson’s Pearson family restricted to ζ(7)](pearson-windows/README.md) reports 335 single-value profiles, wider-window controls and a contour boundary term of rank at most the derivative order.
 
+[The three-value Pearson window](pearson-windows/three-values/README.md) gives the negative margins for 442 endpoint configurations and the calibration against the four-value result.
+
 [Varying the numerator zero order](variable-pole-orders/zero-orders/README.md) lowers the best observed normalized gap to 11.4667, recovers 67 random inputs and distinguishes irreducible parity factors from their product.
