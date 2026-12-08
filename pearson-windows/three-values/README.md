@@ -4,6 +4,8 @@ All **442 distinct three-value endpoint and slope configurations** in the comple
 
 Davidson's preprint supplies the Pearson construction and a certificate for the four-value window starting at seven. The earlier [single-value calculations](../README.md) evaluated primitive finite determinants directly. Here the outputs are approximations to the coefficients in the asymptotic estimates in §2.6 of the preprint. [Davidson, §§2.6 and 4](https://arxiv.org/html/2612.06858v1)
 
+A [follow-up with CPU and model-proposed endpoints](followup.md) checked 5,092 distinct configurations with $C\ge0.5$. Both runs reached −0.52928910 on the default mesh. The −0.52908578 from this first study remains the largest normalized margin across the two studies.
+
 ## Endpoints, scale and results
 
 For derivative order $h=4$ set $t=h+1$ and $q=t+2k+2$. The first $t$ endpoint ratios all equal $a$. The other $2k+2$ ratios are in $[0,a]$. Put $C=(\sum_i\alpha_i-t)/2$ and vary the contour slope $\eta$ in $[0.3,2.5]$ with $2C\ge0.1$. The value $k=3$ selects three consecutive odd zeta arguments, while $k=4$ retains 13 as well. With Davidson's normalization the margin $m=P-A$ is measured per $M^2$. Here $A$ estimates the real contour coefficient and $P$ estimates the arithmetic coefficient.
