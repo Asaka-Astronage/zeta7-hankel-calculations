@@ -46,3 +46,5 @@ Python 3 and mpmath are required. The quadrature computes the integral directly 
 Grade C working draft. A separate Claude calculation checked the residue and determinant table for $n=3,5$. All three sizes were rerun for release. The earlier ChatGPT review concerned the signs of the full forms and the mixed scan. This Abel–Plana argument has no recorded ChatGPT review, Lean formalization or external peer review. The finite values alone give no asymptotic estimate or result on real $\zeta(7)$.
 
 [Variable pole orders](../variable-pole-orders/README.md) compares 161 profiles with degree-matched controls, resolves four 2-adic valuations and checks how the residue contribution changes when the contour moves.
+
+[Davidson’s Pearson family restricted to ζ(7)](../pearson-windows/README.md) reports 335 single-value profiles, wider-window controls and a contour boundary term of rank at most the derivative order.
